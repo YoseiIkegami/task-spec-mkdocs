@@ -6,7 +6,11 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
+        <meta name="description" content="タスク管理を題材に、概要・機能・画面・APIのつながりを学ぶMkDocs仕様書サンプル">
       
+      
+      
+        <link rel="canonical" href="https://yoseiikegami.github.io/task-spec-mkdocs/api/">
       
       
         <link rel="prev" href="../features/screens/">
@@ -17,15 +21,15 @@
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
     
     
       
-        <title>API仕様 - タスク管理システム 仕様書</title>
+        <title>3. APIを確認する - タスク管理システム 仕様書</title>
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
       
         
         <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
@@ -72,7 +76,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#api" class="md-skip">
+        <a href="#api仕様" class="md-skip">
           コンテンツにスキップ
         </a>
       
@@ -108,7 +112,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              API仕様
+              3. APIを確認する
             
           </span>
         </div>
@@ -173,6 +177,18 @@
       
     
     
+      <div class="md-header__source">
+        <a href="https://github.com/YoseiIkegami/task-spec-mkdocs" title="リポジトリへ" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
   </nav>
   
 </header>
@@ -207,6 +223,18 @@
     タスク管理システム 仕様書
   </label>
   
+    <div class="md-nav__source">
+      <a href="https://github.com/YoseiIkegami/task-spec-mkdocs" title="リポジトリへ" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
   <ul class="md-nav__list" data-md-scrollfix>
     
       
@@ -223,7 +251,7 @@
   <span class="md-ellipsis">
     
   
-    ホーム
+    はじめに・読み方
   
 
     
@@ -261,7 +289,7 @@
   <span class="md-ellipsis">
     
   
-    概要
+    1. 全体像をつかむ
   
 
     
@@ -277,7 +305,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    概要
+    1. 全体像をつかむ
   
 
           </label>
@@ -297,7 +325,7 @@
   <span class="md-ellipsis">
     
   
-    目的・スコープ
+    目的と対象範囲
   
 
     
@@ -325,7 +353,7 @@
   <span class="md-ellipsis">
     
   
-    用語集
+    用語とステータス
   
 
     
@@ -371,7 +399,7 @@
   <span class="md-ellipsis">
     
   
-    機能仕様
+    2. 操作を理解する
   
 
     
@@ -387,7 +415,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    機能仕様
+    2. 操作を理解する
   
 
           </label>
@@ -407,7 +435,7 @@
   <span class="md-ellipsis">
     
   
-    機能一覧
+    機能一覧と確認観点
   
 
     
@@ -435,7 +463,7 @@
   <span class="md-ellipsis">
     
   
-    画面仕様
+    画面遷移と入力項目
   
 
     
@@ -479,7 +507,7 @@
   <span class="md-ellipsis">
     
   
-    API仕様
+    3. APIを確認する
   
 
     
@@ -497,7 +525,7 @@
   <span class="md-ellipsis">
     
   
-    API仕様
+    3. APIを確認する
   
 
     
@@ -523,7 +551,29 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#_1" class="md-nav__link">
+  <a href="#エンドポイント一覧" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        エンドポイント一覧
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#共通の認証" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        共通の認証
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#タスク一覧取得" class="md-nav__link">
     <span class="md-ellipsis">
       
         タスク一覧取得
@@ -535,7 +585,18 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
+  <a href="#リクエスト例" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        リクエスト例
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#クエリ" class="md-nav__link">
     <span class="md-ellipsis">
       
         クエリ
@@ -546,7 +607,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
+  <a href="#レスポンス例" class="md-nav__link">
     <span class="md-ellipsis">
       
         レスポンス例
@@ -562,7 +623,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_4" class="md-nav__link">
+  <a href="#タスク登録" class="md-nav__link">
     <span class="md-ellipsis">
       
         タスク登録
@@ -574,7 +635,29 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_5" class="md-nav__link">
+  <a href="#登録の流れ" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        登録の流れ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#リクエスト例_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        リクエスト例
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#リクエストボディ" class="md-nav__link">
     <span class="md-ellipsis">
       
         リクエストボディ
@@ -585,7 +668,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#_6" class="md-nav__link">
+  <a href="#レスポンス" class="md-nav__link">
     <span class="md-ellipsis">
       
         レスポンス
@@ -597,6 +680,17 @@
         
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#実装前に決めること" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        実装前に決めること
+      
+    </span>
+  </a>
   
 </li>
       
@@ -635,7 +729,29 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#_1" class="md-nav__link">
+  <a href="#エンドポイント一覧" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        エンドポイント一覧
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#共通の認証" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        共通の認証
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#タスク一覧取得" class="md-nav__link">
     <span class="md-ellipsis">
       
         タスク一覧取得
@@ -647,7 +763,18 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
+  <a href="#リクエスト例" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        リクエスト例
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#クエリ" class="md-nav__link">
     <span class="md-ellipsis">
       
         クエリ
@@ -658,7 +785,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
+  <a href="#レスポンス例" class="md-nav__link">
     <span class="md-ellipsis">
       
         レスポンス例
@@ -674,7 +801,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_4" class="md-nav__link">
+  <a href="#タスク登録" class="md-nav__link">
     <span class="md-ellipsis">
       
         タスク登録
@@ -686,7 +813,29 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_5" class="md-nav__link">
+  <a href="#登録の流れ" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        登録の流れ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#リクエスト例_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        リクエスト例
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#リクエストボディ" class="md-nav__link">
     <span class="md-ellipsis">
       
         リクエストボディ
@@ -697,7 +846,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#_6" class="md-nav__link">
+  <a href="#レスポンス" class="md-nav__link">
     <span class="md-ellipsis">
       
         レスポンス
@@ -709,6 +858,17 @@
         
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#実装前に決めること" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        実装前に決めること
+      
+    </span>
+  </a>
   
 </li>
       
@@ -728,105 +888,284 @@
                   
 
 
+  
+  
 
-<h1 id="api">API 仕様</h1>
-<p>外部システム連携用の REST API です。認証は API キー（ヘッダー <code>X-API-Key</code>）を使用します。</p>
-<h2 id="_1">タスク一覧取得</h2>
-<pre><code>GET /api/v1/tasks
-</code></pre>
-<h3 id="_2">クエリ</h3>
+
+<h1 id="api仕様">API仕様</h1>
+<p>外部システム向けのREST APIです。ここでは <strong>一覧取得・登録の2つ</strong> を記載します。
+画面の更新・削除操作に対応するAPIは未定義です。</p>
+<h2 id="エンドポイント一覧">エンドポイント一覧</h2>
+<p>エンドポイントは、APIの呼び出し先です。メソッドとパスの組み合わせで操作を指定します。</p>
+<table>
+<thead>
+<tr>
+<th>メソッド</th>
+<th>パス</th>
+<th>用途</th>
+<th>詳細</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td><code>/api/v1/tasks</code></td>
+<td>タスクの一覧取得</td>
+<td><a href="#タスク一覧取得">一覧取得</a></td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/v1/tasks</code></td>
+<td>タスクの登録</td>
+<td><a href="#タスク登録">登録</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="共通の認証">共通の認証</h2>
+<p>リクエストの <code>X-API-Key</code> ヘッダーにAPIキーを指定します。
+APIのホスト名、キーの発行方法・権限、認証失敗時の応答は未定義です。</p>
+<p>以下のHTTP例のホストとキーは説明用の仮値です。このサイトのURLへ送信してもAPIは動きません。</p>
+<h2 id="タスク一覧取得">タスク一覧取得</h2>
+<h3 id="リクエスト例">リクエスト例</h3>
+<p>担当者IDが10のタスクを、1ページあたり20件で取得する例です。</p>
+<div class="highlight"><pre><span></span><code><span class="nf">GET</span> <span class="nn">/api/v1/tasks?assignee_id=10&amp;page=1&amp;per_page=20</span> <span class="kr">HTTP</span><span class="o">/</span><span class="m">1.1</span>
+<span class="na">Host</span><span class="o">:</span> <span class="l">api.example.com</span>
+<span class="na">X-API-Key</span><span class="o">:</span> <span class="l">YOUR_API_KEY</span>
+</code></pre></div>
+<h3 id="クエリ">クエリ</h3>
+<p>クエリは、URLの <code>?</code> 以降で指定する条件です。</p>
 <table>
 <thead>
 <tr>
 <th>名前</th>
 <th>型</th>
-<th>説明</th>
+<th>意味・制約</th>
+<th>要確認事項</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>status</td>
+<td><code>status</code></td>
 <td>string</td>
-<td>ステータスで絞り込み（未着手 / 進行中 / 完了）</td>
+<td>未着手 / 進行中 / 完了で絞り込み</td>
+<td>省略時の対象範囲</td>
 </tr>
 <tr>
-<td>assignee_id</td>
+<td><code>assignee_id</code></td>
 <td>number</td>
-<td>担当者 ID で絞り込み</td>
+<td>担当者IDで絞り込み</td>
+<td>存在しないIDを指定した場合</td>
 </tr>
 <tr>
-<td>page</td>
+<td><code>page</code></td>
 <td>number</td>
-<td>ページ番号（1 始まり）</td>
+<td>ページ番号。1始まり</td>
+<td>省略時の値・範囲外の場合</td>
 </tr>
 <tr>
-<td>per_page</td>
+<td><code>per_page</code></td>
 <td>number</td>
-<td>1 ページあたり件数（最大 100）</td>
+<td>1ページあたりの件数。最大100</td>
+<td>既定値・最小値・上限超過時の応答</td>
 </tr>
 </tbody>
 </table>
-<h3 id="_3">レスポンス例</h3>
-<pre><code class="language-json">{
-  &quot;tasks&quot;: [
-    {
-      &quot;id&quot;: 1,
-      &quot;title&quot;: &quot;仕様書レビュー&quot;,
-      &quot;assignee_id&quot;: 10,
-      &quot;due_date&quot;: &quot;2026-02-15&quot;,
-      &quot;status&quot;: &quot;進行中&quot;,
-      &quot;priority&quot;: &quot;高&quot;
-    }
-  ],
-  &quot;total&quot;: 1
-}
-</code></pre>
-<h2 id="_4">タスク登録</h2>
-<pre><code>POST /api/v1/tasks
-Content-Type: application/json
-</code></pre>
-<h3 id="_5">リクエストボディ</h3>
+<h3 id="レスポンス例">レスポンス例</h3>
+<div class="highlight"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"tasks"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"仕様書レビュー"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"assignee_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">10</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"due_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-02-15"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"進行中"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"priority"</span><span class="p">:</span><span class="w"> </span><span class="s2">"高"</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"total"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="p">}</span>
+</code></pre></div>
+<table>
+<thead>
+<tr>
+<th>フィールド</th>
+<th>型</th>
+<th>意味</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>tasks</code></td>
+<td>array</td>
+<td>このページのタスクの配列</td>
+</tr>
+<tr>
+<td><code>tasks[].id</code></td>
+<td>number</td>
+<td>タスクID</td>
+</tr>
+<tr>
+<td><code>tasks[].title</code></td>
+<td>string</td>
+<td>タイトル</td>
+</tr>
+<tr>
+<td><code>tasks[].assignee_id</code></td>
+<td>number</td>
+<td>担当者ID</td>
+</tr>
+<tr>
+<td><code>tasks[].due_date</code></td>
+<td>string</td>
+<td>期限。例は <code>YYYY-MM-DD</code> 形式</td>
+</tr>
+<tr>
+<td><code>tasks[].status</code></td>
+<td>string</td>
+<td>未着手 / 進行中 / 完了</td>
+</tr>
+<tr>
+<td><code>tasks[].priority</code></td>
+<td>string</td>
+<td>高 / 中 / 低</td>
+</tr>
+<tr>
+<td><code>total</code></td>
+<td>number</td>
+<td>総件数。フィルタ前後のどちらを指すかは要確認</td>
+</tr>
+</tbody>
+</table>
+<p>期限未設定時の返却形式と、一覧取得成功時のHTTPステータスは未定義です。</p>
+<h2 id="タスク登録">タスク登録</h2>
+<h3 id="登録の流れ">登録の流れ</h3>
+<pre class="mermaid"><code>sequenceDiagram
+    autonumber
+    participant Client as 外部システム
+    participant API as タスクAPI
+    Client-&gt;&gt;API: POST /api/v1/tasks
+    API-&gt;&gt;API: 入力内容を検証
+    alt 登録成功
+        API--&gt;&gt;Client: 201 Created
+    else 入力内容に問題がある
+        API--&gt;&gt;Client: 422 入力エラー
+    end</code></pre>
+<p>図は登録成功と入力エラーを示します。認証失敗や通信失敗の応答は、このサンプルでは未定義です。</p>
+<h3 id="リクエスト例_1">リクエスト例</h3>
+<div class="highlight"><pre><span></span><code><span class="nf">POST</span> <span class="nn">/api/v1/tasks</span> <span class="kr">HTTP</span><span class="o">/</span><span class="m">1.1</span>
+<span class="na">Host</span><span class="o">:</span> <span class="l">api.example.com</span>
+<span class="na">X-API-Key</span><span class="o">:</span> <span class="l">YOUR_API_KEY</span>
+<span class="na">Content-Type</span><span class="o">:</span> <span class="l">application/json</span>
+
+<span class="p">{</span>
+<span class="w">  </span><span class="nt">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"仕様書レビュー"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"assignee_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">10</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"due_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-02-15"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"priority"</span><span class="p">:</span><span class="w"> </span><span class="s2">"高"</span>
+<span class="p">}</span>
+</code></pre></div>
+<h3 id="リクエストボディ">リクエストボディ</h3>
+<p>ボディは、登録するデータをJSONで送る部分です。</p>
 <table>
 <thead>
 <tr>
 <th>名前</th>
 <th>型</th>
 <th>必須</th>
-<th>説明</th>
+<th>制約・既定値</th>
+<th>画面の項目</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>title</td>
+<td><code>title</code></td>
 <td>string</td>
-<td>○</td>
-<td>タイトル（最大 100 文字）</td>
+<td>必須</td>
+<td>最大100文字</td>
+<td>タイトル</td>
 </tr>
 <tr>
-<td>assignee_id</td>
+<td><code>assignee_id</code></td>
 <td>number</td>
-<td>○</td>
-<td>担当者 ID</td>
+<td>必須</td>
+<td>担当者のユーザーID</td>
+<td>担当者</td>
 </tr>
 <tr>
-<td>due_date</td>
+<td><code>due_date</code></td>
 <td>string</td>
-<td>-</td>
-<td>期限（YYYY-MM-DD）</td>
+<td>任意</td>
+<td><code>YYYY-MM-DD</code></td>
+<td>期限</td>
 </tr>
 <tr>
-<td>priority</td>
+<td><code>priority</code></td>
 <td>string</td>
-<td>-</td>
-<td>高 / 中 / 低（デフォルト: 中）</td>
+<td>任意</td>
+<td>高 / 中 / 低。省略時は中</td>
+<td>優先度</td>
 </tr>
 </tbody>
 </table>
-<h3 id="_6">レスポンス</h3>
-<ul>
-<li>成功: <code>201 Created</code>、Body に登録したタスクオブジェクト</li>
-<li>バリデーションエラー: <code>422 Unprocessable Entity</code></li>
-</ul>
+<p>ステータスは登録リクエストの定義に含まれていません。登録時の初期値は要確認です。</p>
+<h3 id="レスポンス">レスポンス</h3>
+<table>
+<thead>
+<tr>
+<th>結果</th>
+<th>HTTPステータス</th>
+<th>ボディ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>登録成功</td>
+<td><code>201 Created</code></td>
+<td>登録したタスクオブジェクト</td>
+</tr>
+<tr>
+<td>入力内容に問題がある</td>
+<td><code>422 Unprocessable Entity</code></td>
+<td>エラーの形式は未定義</td>
+</tr>
+</tbody>
+</table>
+<h2 id="実装前に決めること">実装前に決めること</h2>
+<table>
+<thead>
+<tr>
+<th>論点</th>
+<th>決める内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>認証・権限</td>
+<td>APIキーの発行・失効、操作範囲、認証失敗時の応答</td>
+</tr>
+<tr>
+<td>入力とエラー</td>
+<td>不正な日付、存在しない担当者、エラーボディの形式</td>
+</tr>
+<tr>
+<td>任意項目</td>
+<td>期限省略時の保存・返却形式。<code>null</code> を受け付けるか</td>
+</tr>
+<tr>
+<td>一覧</td>
+<td>ページの既定値、総件数の意味、検索・ソート条件</td>
+</tr>
+<tr>
+<td>登録</td>
+<td>初期ステータス、成功レスポンスの全フィールド</td>
+</tr>
+<tr>
+<td>更新・削除</td>
+<td>公開APIに含めるか。含める場合は操作と応答</td>
+</tr>
+</tbody>
+</table>
+<p><a href="../features/list/">機能一覧</a>と照らし合わせ、画面とAPIで同じ項目・制約を扱っているか確認してください。</p>
 
 
 
@@ -847,9 +1186,39 @@ Content-Type: application/json
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
         
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  ページトップへ戻る
+</button>
+        
       </main>
       
         <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="フッター" >
+        
+          
+          <a href="../features/screens/" class="md-footer__link md-footer__link--prev" aria-label="前: 画面遷移と入力項目">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                前
+              </span>
+              <div class="md-ellipsis">
+                画面遷移と入力項目
+              </div>
+            </div>
+          </a>
+        
+        
+      </nav>
+    
   
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
@@ -876,10 +1245,10 @@ Content-Type: application/json
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f", "clipboard.copy": "\u30af\u30ea\u30c3\u30d7\u30dc\u30fc\u30c9\u3078\u30b3\u30d4\u30fc", "search.result.more.one": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3082\u30461\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.more.other": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3042\u3068#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.none": "\u4f55\u3082\u898b\u3064\u304b\u308a\u307e\u305b\u3093\u3067\u3057\u305f", "search.result.one": "1\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.other": "#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.placeholder": "\u691c\u7d22\u30ad\u30fc\u30ef\u30fc\u30c9\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\u3044", "search.result.term.missing": "\u691c\u7d22\u306b\u542b\u307e\u308c\u306a\u3044", "select.version": "\u30d0\u30fc\u30b8\u30e7\u30f3\u5207\u308a\u66ff\u3048"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.footer", "navigation.top", "search.highlight", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f", "clipboard.copy": "\u30af\u30ea\u30c3\u30d7\u30dc\u30fc\u30c9\u3078\u30b3\u30d4\u30fc", "search.result.more.one": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3082\u30461\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.more.other": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3042\u3068#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.none": "\u4f55\u3082\u898b\u3064\u304b\u308a\u307e\u305b\u3093\u3067\u3057\u305f", "search.result.one": "1\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.other": "#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.placeholder": "\u691c\u7d22\u30ad\u30fc\u30ef\u30fc\u30c9\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\u3044", "search.result.term.missing": "\u691c\u7d22\u306b\u542b\u307e\u308c\u306a\u3044", "select.version": "\u30d0\u30fc\u30b8\u30e7\u30f3\u5207\u308a\u66ff\u3048"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
       
     
   </body>

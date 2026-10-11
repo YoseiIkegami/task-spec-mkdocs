@@ -1,3 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+         <loc>https://yoseiikegami.github.io/task-spec-mkdocs/</loc>
+         <lastmod>2026-10-11</lastmod>
+    </url>
+    <url>
+         <loc>https://yoseiikegami.github.io/task-spec-mkdocs/api/</loc>
+         <lastmod>2026-10-11</lastmod>
+    </url>
+    <url>
+         <loc>https://yoseiikegami.github.io/task-spec-mkdocs/glossary/</loc>
+         <lastmod>2026-10-11</lastmod>
+    </url>
+    <url>
+         <loc>https://yoseiikegami.github.io/task-spec-mkdocs/overview/</loc>
+         <lastmod>2026-10-11</lastmod>
+    </url>
+    <url>
+         <loc>https://yoseiikegami.github.io/task-spec-mkdocs/features/list/</loc>
+         <lastmod>2026-10-11</lastmod>
+    </url>
+    <url>
+         <loc>https://yoseiikegami.github.io/task-spec-mkdocs/features/screens/</loc>
+         <lastmod>2026-10-11</lastmod>
+    </url>
 </urlset>

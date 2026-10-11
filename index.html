@@ -6,7 +6,11 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
+        <meta name="description" content="タスク管理を題材に、概要・機能・画面・APIのつながりを学ぶMkDocs仕様書サンプル">
       
+      
+      
+        <link rel="canonical" href="https://yoseiikegami.github.io/task-spec-mkdocs/">
       
       
       
@@ -17,7 +21,7 @@
       
       
       <link rel="icon" href="assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
     
     
       
@@ -25,7 +29,7 @@
       
     
     
-      <link rel="stylesheet" href="assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="assets/stylesheets/main.ec1eaa64.min.css">
       
         
         <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
@@ -72,7 +76,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#_1" class="md-skip">
+        <a href="#はじめに読み方" class="md-skip">
           コンテンツにスキップ
         </a>
       
@@ -108,7 +112,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              ホーム
+              はじめに・読み方
             
           </span>
         </div>
@@ -173,6 +177,18 @@
       
     
     
+      <div class="md-header__source">
+        <a href="https://github.com/YoseiIkegami/task-spec-mkdocs" title="リポジトリへ" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
   </nav>
   
 </header>
@@ -207,6 +223,18 @@
     タスク管理システム 仕様書
   </label>
   
+    <div class="md-nav__source">
+      <a href="https://github.com/YoseiIkegami/task-spec-mkdocs" title="リポジトリへ" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
   <ul class="md-nav__list" data-md-scrollfix>
     
       
@@ -232,7 +260,7 @@
   <span class="md-ellipsis">
     
   
-    ホーム
+    はじめに・読み方
   
 
     
@@ -250,7 +278,7 @@
   <span class="md-ellipsis">
     
   
-    ホーム
+    はじめに・読み方
   
 
     
@@ -276,10 +304,32 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
+  <a href="#まずこの順番で読む" class="md-nav__link">
     <span class="md-ellipsis">
       
-        ドキュメント構成
+        まず、この順番で読む
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#タスク1件で考える" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        タスク1件で考える
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#目的に合わせて読む" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        目的に合わせて読む
       
     </span>
   </a>
@@ -319,7 +369,7 @@
   <span class="md-ellipsis">
     
   
-    概要
+    1. 全体像をつかむ
   
 
     
@@ -335,7 +385,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    概要
+    1. 全体像をつかむ
   
 
           </label>
@@ -355,7 +405,7 @@
   <span class="md-ellipsis">
     
   
-    目的・スコープ
+    目的と対象範囲
   
 
     
@@ -383,7 +433,7 @@
   <span class="md-ellipsis">
     
   
-    用語集
+    用語とステータス
   
 
     
@@ -429,7 +479,7 @@
   <span class="md-ellipsis">
     
   
-    機能仕様
+    2. 操作を理解する
   
 
     
@@ -445,7 +495,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    機能仕様
+    2. 操作を理解する
   
 
           </label>
@@ -465,7 +515,7 @@
   <span class="md-ellipsis">
     
   
-    機能一覧
+    機能一覧と確認観点
   
 
     
@@ -493,7 +543,7 @@
   <span class="md-ellipsis">
     
   
-    画面仕様
+    画面遷移と入力項目
   
 
     
@@ -528,7 +578,7 @@
   <span class="md-ellipsis">
     
   
-    API仕様
+    3. APIを確認する
   
 
     
@@ -568,10 +618,32 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
+  <a href="#まずこの順番で読む" class="md-nav__link">
     <span class="md-ellipsis">
       
-        ドキュメント構成
+        まず、この順番で読む
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#タスク1件で考える" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        タスク1件で考える
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#目的に合わせて読む" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        目的に合わせて読む
       
     </span>
   </a>
@@ -594,37 +666,127 @@
                   
 
 
+  
+  
 
-<h1 id="_1">タスク管理システム 仕様書</h1>
-<p>チーム内のタスクを登録・進捗管理する Web アプリの仕様書です。</p>
-<h2 id="_2">ドキュメント構成</h2>
+
+<h1 id="はじめに読み方">はじめに・読み方</h1>
+<p>このサイトは、<strong>チームの作業を共有するタスク管理システム</strong>を題材にした仕様書サンプルです。
+「誰が・何を・いつまでに行うか」を登録し、進捗を一覧で確認する Web アプリを説明します。</p>
+<div class="admonition note">
+<p class="admonition-title">このサイトで確認できること</p>
+<p>MkDocs + Material for MkDocs で、仕様書をどう構成するかを示しています。
+タスク管理アプリの操作デモではありません。画面の URL や API は仕様上の例です。</p>
+</div>
+<h2 id="まずこの順番で読む">まず、この順番で読む</h2>
+<pre class="mermaid"><code>flowchart TD
+    A[目的と対象範囲&lt;br/&gt;何を解決するシステムか] --&gt; B[用語とステータス&lt;br/&gt;言葉の意味をそろえる]
+    B --&gt; C[機能一覧&lt;br/&gt;何ができるか]
+    C --&gt; D[画面仕様&lt;br/&gt;どう操作するか]
+    D --&gt; E[API仕様&lt;br/&gt;どんなデータをやり取りするか]</code></pre>
 <table>
 <thead>
 <tr>
-<th>セクション</th>
-<th>内容</th>
+<th>順番</th>
+<th>ページ</th>
+<th>読むと分かること</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><a href="overview/">概要</a></td>
-<td>目的・スコープ・対象読者</td>
+<td>1</td>
+<td><a href="overview/">目的と対象範囲</a></td>
+<td>利用者、解決したい課題、含める機能・含めない機能</td>
 </tr>
 <tr>
-<td><a href="glossary/">用語集</a></td>
-<td>タスク・ステータスなどの定義</td>
+<td>2</td>
+<td><a href="glossary/">用語とステータス</a></td>
+<td>タスク・担当者・期限・進捗状態の意味</td>
 </tr>
 <tr>
-<td><a href="features/list/">機能仕様</a></td>
-<td>機能一覧と画面仕様</td>
+<td>3</td>
+<td><a href="features/list/">機能一覧と確認観点</a></td>
+<td>機能ごとの役割、実装・テスト前に確認する点</td>
 </tr>
 <tr>
-<td><a href="api/">API 仕様</a></td>
-<td>外部連携用のエンドポイント</td>
+<td>4</td>
+<td><a href="features/screens/">画面遷移と入力項目</a></td>
+<td>一覧・登録・編集のつながり、入力ルール</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="api/">API仕様</a></td>
+<td>一覧取得・登録のリクエストとレスポンス</td>
 </tr>
 </tbody>
 </table>
-<p>左のナビから各ページへ移動できます。</p>
+<h2 id="タスク1件で考える">タスク1件で考える</h2>
+<p>たとえば、チームで「仕様書レビュー」を依頼するときの流れです。</p>
+<table>
+<thead>
+<tr>
+<th>操作</th>
+<th>具体例</th>
+<th>参照する仕様</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>作業を登録する</td>
+<td>タイトル「仕様書レビュー」、担当者、期限、優先度を入力</td>
+<td><a href="features/screens/#タスク登録">タスク登録</a></td>
+</tr>
+<tr>
+<td>作業を探す</td>
+<td>一覧で担当者を絞り込み、タイトルで検索</td>
+<td><a href="features/screens/#タスク一覧">タスク一覧</a></td>
+</tr>
+<tr>
+<td>進捗を共有する</td>
+<td>編集画面でステータスを「進行中」「完了」に変更</td>
+<td><a href="features/screens/#タスク編集">タスク編集</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="目的に合わせて読む">目的に合わせて読む</h2>
+<table>
+<thead>
+<tr>
+<th>読む人</th>
+<th>先に確認するページ</th>
+<th>確認したいこと</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>要件を確認する人</td>
+<td><a href="overview/">目的と対象範囲</a> → <a href="features/list/">機能一覧</a></td>
+<td>必要な機能が含まれているか</td>
+</tr>
+<tr>
+<td>実装する人</td>
+<td><a href="features/screens/">画面仕様</a> → <a href="api/">API仕様</a></td>
+<td>入力項目・データ形式・画面の動き</td>
+</tr>
+<tr>
+<td>テストする人</td>
+<td><a href="features/list/#確認観点">機能一覧と確認観点</a> → <a href="features/screens/">画面仕様</a></td>
+<td>正常操作、入力制限、削除確認</td>
+</tr>
+<tr>
+<td>MkDocsで仕様書を作る人</td>
+<td><a href="https://qiita.com/yosei_ikegami/items/84533e6ad25b2176c14d">作成・公開の解説記事</a> → <a href="https://github.com/YoseiIkegami/task-spec-mkdocs">ソースコード</a></td>
+<td>ページ構成、設定、Markdownでの図・表の書き方</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">未定義の仕様について</p>
+<p>このサンプルは、実装に必要な全仕様を網羅していません。
+更新・削除API、画面の認証・権限、状態変更の制約などは未定義です。
+各ページの「要確認」を、実際のプロジェクトで埋める論点として使ってください。</p>
+</div>
+<p>次は <a href="overview/">目的と対象範囲</a> で、システムの全体像を確認します。</p>
 
 
 
@@ -645,9 +807,39 @@
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
         
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  ページトップへ戻る
+</button>
+        
       </main>
       
         <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="フッター" >
+        
+        
+          
+          <a href="overview/" class="md-footer__link md-footer__link--next" aria-label="次: 目的と対象範囲">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                次
+              </span>
+              <div class="md-ellipsis">
+                目的と対象範囲
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
   
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
@@ -674,10 +866,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": [], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f", "clipboard.copy": "\u30af\u30ea\u30c3\u30d7\u30dc\u30fc\u30c9\u3078\u30b3\u30d4\u30fc", "search.result.more.one": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3082\u30461\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.more.other": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3042\u3068#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.none": "\u4f55\u3082\u898b\u3064\u304b\u308a\u307e\u305b\u3093\u3067\u3057\u305f", "search.result.one": "1\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.other": "#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.placeholder": "\u691c\u7d22\u30ad\u30fc\u30ef\u30fc\u30c9\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\u3044", "search.result.term.missing": "\u691c\u7d22\u306b\u542b\u307e\u308c\u306a\u3044", "select.version": "\u30d0\u30fc\u30b8\u30e7\u30f3\u5207\u308a\u66ff\u3048"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.footer", "navigation.top", "search.highlight", "content.code.copy"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f", "clipboard.copy": "\u30af\u30ea\u30c3\u30d7\u30dc\u30fc\u30c9\u3078\u30b3\u30d4\u30fc", "search.result.more.one": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3082\u30461\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.more.other": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3042\u3068#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.none": "\u4f55\u3082\u898b\u3064\u304b\u308a\u307e\u305b\u3093\u3067\u3057\u305f", "search.result.one": "1\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.other": "#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.placeholder": "\u691c\u7d22\u30ad\u30fc\u30ef\u30fc\u30c9\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\u3044", "search.result.term.missing": "\u691c\u7d22\u306b\u542b\u307e\u308c\u306a\u3044", "select.version": "\u30d0\u30fc\u30b8\u30e7\u30f3\u5207\u308a\u66ff\u3048"}, "version": null}</script>
     
     
-      <script src="assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="assets/javascripts/bundle.d7400e89.min.js"></script>
       
     
   </body>
