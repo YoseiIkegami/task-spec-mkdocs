@@ -1,19 +1,45 @@
 site_name: タスク管理システム 仕様書
+site_description: タスク管理を題材に、概要・機能・画面・APIのつながりを学ぶMkDocs仕様書サンプル
+site_url: https://yoseiikegami.github.io/task-spec-mkdocs/
+repo_url: https://github.com/YoseiIkegami/task-spec-mkdocs
 
 theme:
   name: material
   language: ja
+  features:
+    - navigation.footer
+    - navigation.top
+    - search.highlight
+    - content.code.copy
   palette:
     - scheme: default
       primary: indigo
       accent: indigo
 
 nav:
-  - ホーム: index.md
-  - 概要:
-      - 目的・スコープ: overview.md
-      - 用語集: glossary.md
-  - 機能仕様:
-      - 機能一覧: features/list.md
-      - 画面仕様: features/screens.md
-  - API仕様: api.md
+  - はじめに・読み方: index.md
+  - 1. 全体像をつかむ:
+      - 目的と対象範囲: overview.md
+      - 用語とステータス: glossary.md
+  - 2. 操作を理解する:
+      - 機能一覧と確認観点: features/list.md
+      - 画面遷移と入力項目: features/screens.md
+  - 3. APIを確認する: api.md
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - pymdownx.highlight
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+validation:
+  links:
+    anchors: warn
