@@ -34,8 +34,8 @@ python -m pip install -r requirements.txt
 python -m mkdocs serve
 ```
 
-ブラウザで http://127.0.0.1:8000 を開く。  
-ポートが被る場合は `python -m mkdocs serve -a 127.0.0.1:8004` のように指定する。
+ブラウザで http://127.0.0.1:8000 を開きます。
+ポートが被る場合は `python -m mkdocs serve -a 127.0.0.1:8004` のように指定します。
 
 ## 公開前の確認
 
@@ -48,7 +48,7 @@ Mermaidはブラウザで描画するため、プレビューで図の表示、�
 
 ## 公開リポジトリとして GitHub に上げる
 
-1. GitHub で **New repository** を作成（Public、README は不要でよい）
+1. GitHub で New repository を作成（Public、README は不要でよい）
 2. このフォルダの中身を、新しいリポジトリのルートとして push する
 
 ```bash
@@ -61,10 +61,10 @@ git remote add origin https://github.com/<あなたのユーザー名>/<リポ�
 git push -u origin main
 ```
 
-3. **Actions** でワークフローの成功と、`gh-pages` ブランチの作成を確認する
-4. リポジトリの **Settings > Pages** を開く
-5. **Source** で **Deploy from a branch** を選び、**Branch** に `gh-pages`、フォルダは `/ (root)` のまま **Save** する
-6. 数分後、**https://&lt;ユーザー名&gt;.github.io/&lt;リポジトリ名&gt;/** で仕様書が公開される
+3. Actions でワークフローの成功と、`gh-pages` ブランチの作成を確認する
+4. リポジトリの Settings > Pages を開く
+5. Source で Deploy from a branch を選び、Branch に `gh-pages`、フォルダは `/ (root)` のまま Save する
+6. 数分後、https://&lt;ユーザー名&gt;.github.io/&lt;リポジトリ名&gt;/ で仕様書が公開される
 
 以後は `main` への push でビルド・公開が動きます。
 この方式ではPagesのSourceを「GitHub Actions」にする設定とは手順が異なります。
