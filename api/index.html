@@ -893,7 +893,7 @@
 
 
 <h1 id="api仕様">API仕様</h1>
-<p>外部システム向けのREST APIです。ここでは <strong>一覧取得・登録の2つ</strong> を記載します。
+<p>外部システム向けのREST APIです。このページでは一覧取得と登録を説明します。
 画面の更新・削除操作に対応するAPIは未定義です。</p>
 <h2 id="エンドポイント一覧">エンドポイント一覧</h2>
 <p>エンドポイントは、APIの呼び出し先です。メソッドとパスの組み合わせで操作を指定します。</p>
@@ -1050,7 +1050,8 @@ APIのホスト名、キーの発行方法・権限、認証失敗時の応答�
     else 入力内容に問題がある
         API--&gt;&gt;Client: 422 入力エラー
     end</code></pre>
-<p>図は登録成功と入力エラーを示します。認証失敗や通信失敗の応答は、このサンプルでは未定義です。</p>
+<p>図は登録に成功した場合と、入力内容に問題がある場合の応答を示しています。
+認証失敗や通信失敗の応答は、このサンプルでは未定義です。</p>
 <h3 id="リクエスト例_1">リクエスト例</h3>
 <div class="highlight"><pre><span></span><code><span class="nf">POST</span> <span class="nn">/api/v1/tasks</span> <span class="kr">HTTP</span><span class="o">/</span><span class="m">1.1</span>
 <span class="na">Host</span><span class="o">:</span> <span class="l">api.example.com</span>
@@ -1065,7 +1066,7 @@ APIのホスト名、キーの発行方法・権限、認証失敗時の応答�
 <span class="p">}</span>
 </code></pre></div>
 <h3 id="リクエストボディ">リクエストボディ</h3>
-<p>ボディは、登録するデータをJSONで送る部分です。</p>
+<p>リクエストボディには、登録するデータをJSONで記載します。</p>
 <table>
 <thead>
 <tr>
